@@ -16,4 +16,4 @@ readme = "README.md"
 exclude=[".github/", "tests.sh"]
 
 [dependencies]
-thiserror = "1.0"
+thiserror = "2.0"
