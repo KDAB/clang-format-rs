@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/KDAB/clang-format-rs/compare/v0.3.0...HEAD)
 
+### Changed
+
+- Updated `thiserror` to 2.0
+
 ## [0.3.0](https://github.com/KDAB/clang-format-rs/compare/v0.2.0...v0.3.0) - 2023-10-06
 
 ### Added
